@@ -1,0 +1,27 @@
+Identifier: DDI-MEX-INEGI-ENCUCI-2020-V01
+  
+Title: Encuesta Nacional de Cultura Cívica (ENCUCI) 2020
+  
+Description: La Encuesta Nacional de Cultura Cívica (ENCUCI) 2020 es resultado de la colaboración entre el Instituto Nacional de Estadística y Geografía (INEGI) y el Instituto Nacional Electoral (INE), en el marco de los trabajos para la elaboración del Informe País 2020 que busca conocer los valores y prácticas de los(las) ciudadanos(as), con el objetivo de entender el involucramiento de la ciudadanía en los asuntos públicos, diseñar estrategias para promover esa participación, así como la interacción constructiva con autoridades e instituciones. Con la ENCUCI se busca conocer las características de la cultura cívica y el ejercicio de ciudadanía de las y los mexicanos.
+  
+Modified: 2021-03-24
+  
+Publisher: Instituto Nacional de Estadística y Geografía, INEGI
+  
+Mbox: atencion.usuarios@inegi.org.mx
+  
+License: https://www.inegi.org.mx/inegi/terminos.html
+  
+DataDictionary: https://www.inegi.org.mx/rnm/index.php/catalog/647/data_dictionary?idPro=
+  
+Keyword: "Democracia", "Creencias",  "Valores", "Actitudes", "Relaciones", "Participación", "Representación".
+
+ContactPoint: Mtro. J. Armando Aguiar Rodríguez, 800 111 4634
+  
+Temporal: 2019-08-2020-09
+  
+Spatial: Estados Unidos Mexicanos
+  
+AccrualPeriodicity: No determinada
+
+Distribution: https://www.inegi.org.mx/programas/encuci/2020/
